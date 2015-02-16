@@ -25,6 +25,23 @@ This does not need much explanation. :-) In particular, I would be happy to rece
 
 I have been tinkering with the idea of allowing arbitrary 2d transformations to be applied to points just before computing the paths. This would allow, for instance, to add a fisheye effect to existing graphs.
 
+Workflow
+--------
+
+You can use whatever workflow seems reasonable, but I find that the simplest way to develop Paths.js is the following:
+
+- first, I develop a new chart by working directly in the [demo application](https://github.com/andreaferretti/paths-js-demo) and checking that everything works correctly there
+- then, I move the chart to a local copy of the Paths.js repository, and fix the relative imports if necessary
+- while still working locally, I commit the chart and tag it
+- I point the demo application to the local copy of Paths.js and check that everything still works correctly
+- if not, I remove the local tag, fix what needed and repeat
+- when it works, I still remove the tag and add tests
+- when tests are ok, I update the version in `bower.json` and `package.json`, make the final commit of the feature and add the tag
+
+I know this is cumbersome, but I have not found a more sane way to keep the library and demo separated. Ideally, I would use some kind multiproject configuration, but it seems that Bower does not support such cases. The intermediate adding and removal of git tags is needed to make Bower recognize the existence of a new version.
+
+Any suggestions to improve the workflow are welcome!
+
 Guidelines
 ----------
 
