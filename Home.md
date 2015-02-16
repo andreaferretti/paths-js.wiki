@@ -13,3 +13,4 @@ Paths.js offers three APIs, of increasing abstraction. The lowest level is a cha
 - [Low level API](Low level API)
 - [Mid level API (shapes)](Mid level API)
 - [High level API (graphs)](High level API)
+- [Miscellaneous](Miscellaneous)
