@@ -3,6 +3,7 @@ Useful links
 
 - [Philosophy](Philosophy)
 - [Contributing](Contributing)
+- [Installation and usage](Installation)
 
 How to use
 ----------
