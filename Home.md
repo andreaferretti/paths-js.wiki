@@ -1,7 +1,8 @@
 Useful links
 ------------
 
-[Philosophy](Philosophy)
+- [Philosophy](Philosophy)
+- [Contributing](Contributing)
 
 How to use
 ----------
