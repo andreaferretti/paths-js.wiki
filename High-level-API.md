@@ -1,9 +1,15 @@
-High level API (graphs)
------------------------
-
 Based on the shapes above, we can construct more complex graphs. At this level, the API assume one has a collection of data that has to be shown on a graph, and take care of normalizing the data, so that for instance if you display multiple line graphs on the same chart, the scales are normalized.
 
-All graph objects - that is, objects returned by some graph functions - have the field `curves` that contains an array, and possibly more fields, depending on the graph. Each element of `curves` has the properties `item`, which is a reference to the corresponding data item, `index`, and one or more field containing shape objects, for instance `sector` in the case of the pie graph, or `line` and `area` for the line charts. Thus, a graph object has the shape:
+Common structure
+----------------
+
+All graph objects - that is, objects returned by some graph functions below - have the field `curves` that contains an array, and possibly more fields, depending on the graph. Each element `curves` has the properties:
+
+- `item`, which is a reference to the corresponding data item,
+- `index`
+- and one or more field containing shape objects, for instance `sector` in the case of the pie graph, or `line` and `area` for the line charts.
+
+Thus, a graph object has the shape:
 
     {
       curves: [
@@ -31,6 +37,9 @@ All of the following graph APIs accept a parameter named `compute` which is a ha
 All curves in the `curves` array will contain the corresponding properties in addition to `index` and `item`; for instance in the example above each curve will have the `color` property. Each function in the `compute` hash receives two parameters `index` and `item`; where it makes sense it also receives a third parameter `group` containing a group index (for items that are clustered).
 
 This feature is useful if the resulting graph will be rendered with a somewhat static template engine, such as Mustache, that needs to have all fields precomputed. More flexible template engines, such as the one in Ractive, allow custom expressions to be evaluated in templates, so there will be generally no need for the `compute` parameter.
+
+Charts
+------
 
 - [Pie charts](Pie charts)
 - [Bar charts](Bar charts)
