@@ -8,6 +8,7 @@ In designing Paths.js, I have tried to follow a few principles:
 * all exposed methods should be pure
 * from this follows that it is trivial to test components
 * and that they work on Node.js as well
+* it should be easy to integrate Paths.js into various frameworks
 
 For a more detailed exposition of the philosophy behind Paths.js, see [this blog post](http://mlarocca.github.io/01-22-2014/pathsjs_ractive.html) by Marcello La Rocca. Also, check the slides from [my talk at MilanoJS user group](https://github.com/andreaferretti/paths-talk-slides), together with the [examples](https://github.com/andreaferretti/paths-talk-examples).
 
