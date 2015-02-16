@@ -24,3 +24,15 @@ This does not need much explanation. :-) In particular, I would be happy to rece
 ### New general features
 
 I have been tinkering with the idea of allowing arbitrary 2d transformations to be applied to points just before computing the paths. This would allow, for instance, to add a fisheye effect to existing graphs.
+
+Guidelines
+----------
+
+There are not many restrictions on how to contribute. Just be sure to follow the [general philosophy](Philosophy) and add tests for your work (see the existing tests as an example).
+
+Paths.js does not currently depend on external libraries, and it will remain so. There are a couple of reasons for this:
+
+- it is currently very hard to provide a library that depends on third-party libraries in a Javascript environment, while still making sure that this will work with both AMD or Common.js modules, and also as a standalone script
+- it helps to keep the size of the library reasonable
+
+Personally, I would have benefited from a collection library, such as Ramda or Lodash, but Coffeescript list comprehensions and ES5 `Array` methods make this more tolerable.
