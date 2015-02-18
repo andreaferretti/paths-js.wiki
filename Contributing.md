@@ -25,6 +25,10 @@ This does not need much explanation. :-) In particular, I would be happy to rece
 
 I have been tinkering with the idea of allowing arbitrary 2d transformations to be applied to points just before computing the paths. This would allow, for instance, to add a fisheye effect to existing graphs.
 
+### Porting to other languages
+
+A binding for [Scala.js](http://www.scala-js.org/) is in progress. A nice contribution would be to create bindings for other languages, such as [ClojureScript](https://github.com/clojure/clojurescript) or [TypeScript](http://www.typescriptlang.org/).
+
 Workflow
 --------
 
