@@ -94,3 +94,18 @@ A connector is an S-shaped path between two given points and lives in `paths.con
     });
 
 The `Connector` function takes as input an object having the `start` and `end` properties, both of which are points in the plane.
+
+
+### Curved Rectangle ###
+
+A curved rectangle looks like a rectangle after Dalì has passed. It is a shape with vertical straight lines connected by two S-shaped connectors on the top and bottom. See the demo of the [Sankey Diagram] to see some examples of this shape. It lives in `paths.curved-rectangle`:
+
+    var CurvedRectangle = require('paths/curved-rectangle');
+    var curvedRectangle = CurvedRectangle({
+      topleft: [1, 12],
+      topright: [5, 10],
+      bottomleft: [1, 7],
+      bottomright: [5, 6]
+    });
+
+The `CurvedRectangle` function takes as input an object having the four points `topleft`, `topright`, `bottomleft` and `bottomright`.
