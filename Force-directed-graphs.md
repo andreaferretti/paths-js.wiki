@@ -32,7 +32,7 @@ The usage is as follows:
       compute: {
         color: function(i) { return somePalette[i]; }
       },
-      node_accessor: function (x) { return x.id; },
+      nodeaccessor: function (x) { return x.id; },
       width: 500,
       height: 400,
       attraction: 1.1,
@@ -44,8 +44,8 @@ Parameters:
 
 * `width`, `height`: have the obvious geometric meaning
 * `data`: contains an object with nodes and links. The precise form of the data is not important, because the actual value of the data will be extracted by the `node_accessor` and `link_accessor` functions.
-* `node_accessor` (optional, default identity): a function that is applied to each datum inside each item in `data.nodes` to extract its id.
-* `link_accessor` (optional, default identity): a function that is applied to each datum inside each item in `data.links`.
+* `nodeaccessor` (optional, default identity): a function that is applied to each datum inside each item in `data.nodes` to extract its id.
+* `linkaccessor` (optional, default identity): a function that is applied to each datum inside each item in `data.links`.
 * `attraction` (optional, default 1): a physical parameter: increasing it will make the links stronger
 * `repulsion` (optional, default 1): a physical parameter: increasing it will make nodes repel each other more strongly
 * `threshold` (optional, default 0.5): a parameter between `0` and `1`: higher values will lead to more accurate layouts but slower rendering
