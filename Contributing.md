@@ -27,7 +27,7 @@ I have been tinkering with the idea of allowing arbitrary 2d transformations to 
 
 ### Porting to other languages
 
-A binding for [Scala.js](http://www.scala-js.org/) is in progress. A nice contribution would be to create bindings for other languages, such as [ClojureScript](https://github.com/clojure/clojurescript) or [TypeScript](http://www.typescriptlang.org/).
+There are [bindings](https://github.com/andreaferretti/paths-scala-js) to use Paths.js with [Scala.js](http://www.scala-js.org/). A nice contribution would be to create bindings for other languages, such as [ClojureScript](https://github.com/clojure/clojurescript) or [TypeScript](http://www.typescriptlang.org/).
 
 Workflow
 --------
