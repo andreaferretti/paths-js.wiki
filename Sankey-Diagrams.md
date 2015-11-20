@@ -27,7 +27,7 @@ Sankey diagrams are a specific type of flow diagram, in which the arrows are pro
       width: 500,
       height: 400,
       gutter: 10,
-      rect_width: 10
+      rectWidth: 10
     });
 
 Parameters:
