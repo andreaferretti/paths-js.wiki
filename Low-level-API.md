@@ -53,7 +53,7 @@ is equivalent to:
       .smoothcurveto({x2: 2, y2: 5, x: 2, y: 6})
       .qcurveto({x1: 0, y1: 1, x: 2, y: 3})
       .smoothqcurveto({x: 6, y: -3})
-      .arc({rx: 3, ry: 3, xrot: 2, large_arc_flag: 0, sweep_flag: 1, x: 6, y: -3})
+      .arc({rx: 3, ry: 3, xrot: 2, largeArcFlag: 0, sweepFlag: 1, x: 6, y: -3})
       .closepath()
 
 The verbose API can be freely mixed with the shorter one, so for instance:
@@ -66,3 +66,5 @@ The verbose API can be freely mixed with the shorter one, so for instance:
       .qcurveto({x1: 0, y1: 1, x: 2, y: 3})
 
 is perfectly valid.
+
+**NOTE**: `largeArcFlag` used to be `large_arc_flag` before 0.4. Similarly, `sweepFlag` used to be `sweep_flag`.
