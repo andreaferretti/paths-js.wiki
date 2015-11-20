@@ -37,8 +37,10 @@ Parameters:
 * `nodeaccessor` (optional, default identity): a function that is applied to each datum inside each item in `data.nodes` to extract its id.
 * `linkaccessor` (optional, default identity): a function that is applied to each datum inside each item in `data.links`.
 * `gutter` (optional, default 10): the space to leave between each bar
-* `rect_width` (optional, default 10): the width of each bar
+* `rectWidth` (optional, default 10): the width of each bar
 * `compute` (optional): see the introduction. Each function here has three parameters: `index`, `item` and `group`, where the third one represents the outer index in the `nodes` array.
+
+**NOTE**: `rectWidth` used to be `rect_width` before 0.4.
 
 `nodes` is a list of lists of objects. Each list represent a level of the diagram; each element in a list is an object from which we can extract an id with the `nodeaccessor` function. Ids should be unique to avoid wrong associations.
 
