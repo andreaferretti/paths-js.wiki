@@ -1,6 +1,6 @@
 Contributions to Paths.js are always welcome! If you feel like helping, be sure to contact me through Github, so that efforts are not duplicated.
 
-The library is currently written in [Coffeescript](http://coffeescript.org/). If you are a Javascript user, don't be scared: it should only take a rapid tour to get you acquainted with the language, as it is semantically very similar to Javascript.
+The library is currently written in Javascript, using the ES2015 standard. This is then compiled with [Babel](https://babeljs.io/) to run into today's browsers.
 
 If you do not feel like contributing to the library directly, you can always help by spreading the word, or by improving the [demo](https://github.com/andreaferretti/paths-js-demo). I am also developing [another demo](https://github.com/andreaferretti/paths-js-react-demo), based on React.
 
@@ -56,4 +56,4 @@ Paths.js does not currently depend on external libraries, and it will remain so.
 - it is currently very hard to provide a library that depends on third-party libraries in a Javascript environment, while still making sure that this will work with both AMD or Common.js modules, and also as a standalone script
 - it helps to keep the size of the library reasonable
 
-Personally, I would have benefited from a collection library, such as Ramda or Lodash, but Coffeescript list comprehensions and ES5 `Array` methods make this more tolerable.
+Personally, I would have benefited from a collection library, such as Ramda or Lodash, but E2015 new style of iteration and ES5 `Array` methods make this more tolerable.
