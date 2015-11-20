@@ -56,4 +56,4 @@ Paths.js does not currently depend on external libraries, and it will remain so.
 - it is currently very hard to provide a library that depends on third-party libraries in a Javascript environment, while still making sure that this will work with both AMD or Common.js modules, and also as a standalone script
 - it helps to keep the size of the library reasonable
 
-Personally, I would have benefited from a collection library, such as Ramda or Lodash, but E2015 new style of iteration and ES5 `Array` methods make this more tolerable.
+Personally, I would have benefited from a collection library, such as Ramda or Lodash, but ES2015 new style of iteration and ES5 `Array` methods make this more tolerable.
