@@ -56,6 +56,8 @@ is equivalent to:
       .arc({rx: 3, ry: 3, xrot: 2, largeArcFlag: 0, sweepFlag: 1, x: 6, y: -3})
       .closepath()
 
+**NOTE**: `largeArcFlag` used to be `large_arc_flag` before 0.4. Similarly, `sweepFlag` used to be `sweep_flag`.
+
 The verbose API can be freely mixed with the shorter one, so for instance:
 
     Path()
@@ -66,5 +68,3 @@ The verbose API can be freely mixed with the shorter one, so for instance:
       .qcurveto({x1: 0, y1: 1, x: 2, y: 3})
 
 is perfectly valid.
-
-**NOTE**: `largeArcFlag` used to be `large_arc_flag` before 0.4. Similarly, `sweepFlag` used to be `sweep_flag`.
