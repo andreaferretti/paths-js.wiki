@@ -12,7 +12,7 @@ It is comprised of various AMD modules. If you use [RequireJS](http://requirejs.
 
 (the actual path will depend on your bower configuration). Then import the various modules like
 
-    var Pie = require('paths/pie');
+    var Pie = require(['paths/pie']);
 
 ### Node.js ###
 
