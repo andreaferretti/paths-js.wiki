@@ -5,14 +5,14 @@ The `Bar` graph can be used as follows:
       data: [
         [
           { name: 'Italy', population: 59859996 },
-          { name: 'Spain', population: 46704314 }
+          { name: 'Spain', population: 46704314 },
           { name: 'France', population: 65806000 },
           { name: 'Romania', population: 20121641 },
           { name: 'Greece', population: 10815197 }
         ],
         [
           { name: 'Zambia', population: 14580290 },
-          { name: 'Cameroon', population: 20386799 }
+          { name: 'Cameroon', population: 20386799 },
           { name: 'Nigeria', population: 173615000 },
           { name: 'Ethiopia', population: 86613986 },
           { name: 'Ghana', population: 24658823 }
