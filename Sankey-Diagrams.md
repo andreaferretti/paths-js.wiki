@@ -1,34 +1,36 @@
 Sankey diagrams are a specific type of flow diagram, in which the arrows are proportional to the flow quantity. They are classically used to visualize energy accounts or material flow on a regional or national level, but they can represent any kind of quantitative flow, from source (to the left) to target (to the right). They are also closely related to "Alluvial diagrams". It can be used as follows:
 
-    var Sankey = require('paths/sankey');
-    var sankey = Sankey({
-      data: {
-        nodes:[
-          [{id:"pippo"},{id:"pluto"},{id:"paperino"}],
-          [{id:"qui"},{id:"quo"},{id:"qua"}],
-          [{id:"nonna papera"},{id:"ciccio"}]
-        ],
-        links:[
-          {start:"pippo", end:"quo", weight:10},
-          {start:"pippo", end:"qua", weight:30},
-          {start:"pluto", end:"nonna papera", weight:10},
-          {start:"pluto", end:"qui", weight:10},
-          {start:"pluto", end:"quo", weight:10},
-          {start:"paperino", end:"ciccio", weight:100},
-          {start:"qui", end:"ciccio", weight: 20},
-          {start:"quo", end:"ciccio", weight: 10},
-          {start:"qua", end:"nonna papera", weight: 30}
-        ]
-      },
-      compute: {
-        color: function(i) { return somePalette[i]; }
-      },
-      nodeaccessor: function (x) { return x.id; },
-      width: 500,
-      height: 400,
-      gutter: 10,
-      rectWidth: 10
-    });
+```js
+var Sankey = require('paths/sankey');
+var sankey = Sankey({
+  data: {
+    nodes:[
+      [{id:"pippo"},{id:"pluto"},{id:"paperino"}],
+      [{id:"qui"},{id:"quo"},{id:"qua"}],
+      [{id:"nonna papera"},{id:"ciccio"}]
+    ],
+    links:[
+      {start:"pippo", end:"quo", weight:10},
+      {start:"pippo", end:"qua", weight:30},
+      {start:"pluto", end:"nonna papera", weight:10},
+      {start:"pluto", end:"qui", weight:10},
+      {start:"pluto", end:"quo", weight:10},
+      {start:"paperino", end:"ciccio", weight:100},
+      {start:"qui", end:"ciccio", weight: 20},
+      {start:"quo", end:"ciccio", weight: 10},
+      {start:"qua", end:"nonna papera", weight: 30}
+    ]
+  },
+  compute: {
+    color: function(i) { return somePalette[i]; }
+  },
+  nodeaccessor: function (x) { return x.id; },
+  width: 500,
+  height: 400,
+  gutter: 10,
+  rectWidth: 10
+});
+```
 
 Parameters:
 
