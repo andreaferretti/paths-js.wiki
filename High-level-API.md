@@ -46,6 +46,7 @@ Charts
 - [Stock charts](Stock charts)
 - [Smooth line charts](Smooth line charts)
 - [Radar charts](Radar charts)
+- [Stack charts](Stack charts)
 - [Tree charts](Tree charts)
 - [Waterfall charts](Waterfall graphs)
 - [Force-directed graphs (experimental)](Force-directed graphs)
