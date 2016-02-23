@@ -51,3 +51,4 @@ Charts
 - [Waterfall charts](Waterfall graphs)
 - [Force-directed graphs (experimental)](Force-directed graphs)
 - [Sankey diagrams](Sankey Diagrams)
+- [Voronoi diagrams](Voronoi Diagrams)
