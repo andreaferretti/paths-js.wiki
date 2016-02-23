@@ -2,24 +2,26 @@ The [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram) of a set of
 Paths.js computes the Voronoi diagram of a given set of sites using the Euclidean metric to measure the distance between points. The algorithm used for the computation is the [Fortune's algorithm](https://en.wikipedia.org/wiki/Fortune's_algorithm), which is characterized by *O*(*n* \* *log(n)*) complexity. Four points are added to the given input sites for the purpose of visualization. These points are placed sufficiently far from the given input sites in order not to affect the portion of the plot that is shown.
 The `Voronoi` graph can be used as follows:
 
-    var Voronoi = require('paths/voronoi');
-    var voronoi = Voronoi({
-      data: [
-        { city: 'London', latitude: 51.51, longitude: -0.13},
-        { city: 'Milan', latitude: 45.47, longitude: 9.19},
-        { city: 'Madrid', latitude: 40.42, longitude: -3.70},
-        { city: 'Lyon', latitude: 45.76, longitude: 4.83},
-        { city: 'Berlin', latitude: 52.52, longitude: 13.40},
-      ],
-      accessor: function(x) { return [x.latitude, x.longitude]; },
-      compute: {
-        color: function(i) { return somePalette[i]; }
-      },
-      xrange: [40, 55],
-      yrange: [-5, 10],
-      width:  500,
-      height: 380,
-    });
+```js
+var Voronoi = require('paths/voronoi');
+var voronoi = Voronoi({
+  data: [
+    { city: 'London', latitude: 51.51, longitude: -0.13},
+    { city: 'Milan', latitude: 45.47, longitude: 9.19},
+    { city: 'Madrid', latitude: 40.42, longitude: -3.70},
+    { city: 'Lyon', latitude: 45.76, longitude: 4.83},
+    { city: 'Berlin', latitude: 52.52, longitude: 13.40},
+  ],
+  accessor: function(x) { return [x.latitude, x.longitude]; },
+  compute: {
+    color: function(i) { return somePalette[i]; }
+  },
+  xrange: [40, 55],
+  yrange: [-5, 10],
+  width:  500,
+  height: 380,
+});
+```
 
 Parameters:
 
