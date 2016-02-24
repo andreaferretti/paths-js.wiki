@@ -32,19 +32,53 @@ There are [bindings](https://github.com/andreaferretti/paths-scala-js) to use Pa
 Workflow
 --------
 
-You can use whatever workflow seems reasonable, but I find that the simplest way to develop Paths.js is the following:
+The simplest way to develop in Paths.js right now is to use the [React demo](https://github.com/andreaferretti/paths-js-react-demo) together with [NPM links](https://docs.npmjs.com/cli/link).
 
-- first, I develop a new chart by working directly in the [demo application](https://github.com/andreaferretti/paths-js-demo) and checking that everything works correctly there
-- then, I move the chart to a local copy of the Paths.js repository, and fix the relative imports if necessary
-- while still working locally, I commit the chart and tag it
-- I point the demo application to the local copy of Paths.js and check that everything still works correctly
-- if not, I remove the local tag, fix what needed and repeat
-- when it works, I still remove the tag and add tests
-- when tests are ok, I update the version in `bower.json` and `package.json`, make the final commit of the feature and add the tag
+As a preliminary, clone both the library and the demo:
 
-I know this is cumbersome, but I have not found a more sane way to keep the library and demo separated. Ideally, I would use some kind multiproject configuration, but it seems that Bower does not support such cases. The intermediate adding and removal of git tags is needed to make Bower recognize the existence of a new version.
+```bash
+git clone https://github.com/andreaferretti/paths-js.git paths-js
+git clone https://github.com/andreaferretti/paths-js-react-demo.git react-demo
+```
 
-Any suggestions to improve the workflow are welcome!
+Install their dependencies:
+
+```bash
+cd paths-js
+npm install
+cd ../react-demo
+npm install
+```
+
+Make the library globally available:
+
+```bash
+cd ../paths-js/dist/node
+npm link
+```
+
+Then link it from the demo:
+
+```bash
+cd ../../../react-demo
+npm link paths-js
+```
+
+Whenever you want to work on the library, tell NPM to compile it in background:
+
+```bash
+cd ../paths-js
+npm run watch
+```
+
+In another shell, start the demo application with live reloading:
+
+```bash
+cd ../react-demo
+npm start
+```
+
+Now, whenever you make a modification, either to the library or the demo, everything will be recompiled in background and the page will refresh to show the effect.
 
 Guidelines
 ----------
