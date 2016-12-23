@@ -26,6 +26,7 @@ var bar = Bar({
   width: 500,
   height: 400,
   gutter: 10,
+  offset: [20, 30],
   max: 200000000,
   min: 0
 });
@@ -36,6 +37,7 @@ Parameters:
 * `width`, `height`: have the obvious geometric meaning
 * `data`: contains an array of arrays with the data to plot. The precise form of the data is not important, because the actual value of the data will be extracted by the `accessor` function. Each array will be represented by a series of bars with the same index.
 * `accessor`: a function that is applied to each datum inside each item in `data` to extract a numeric value
+* `offset` (optional, default = [0, 0]): how much to shift the bar chart
 * `gutter` (optional, default = 10): the space to leave between each group of bars
 * `min`, `max` (optional): computed based on the data if missing
 * `compute` (optional): see the introduction.
