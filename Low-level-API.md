@@ -68,11 +68,50 @@ Path()
 
 The verbose API can be freely mixed with the shorter one, so for instance:
 
-    Path()
-      .moveto(2, 10)
-      .lineto(3, 5)
-      .curveto({x1: 1, y1: 1, x2: 2, y2: 5, x: 3, y:1})
-      .smoothcurveto(2, 5, 2, 6)
-      .qcurveto({x1: 0, y1: 1, x: 2, y: 3})
+```js
+Path()
+  .moveto(2, 10)
+  .lineto(3, 5)
+  .curveto({x1: 1, y1: 1, x2: 2, y2: 5, x: 3, y:1})
+  .smoothcurveto(2, 5, 2, 6)
+  .qcurveto({x1: 0, y1: 1, x: 2, y: 3})
+```
 
 is perfectly valid.
+
+### Transforms  ###
+
+In addition to the methods that mirror the SVG specification, the `Path()` object provides functions that transform the entire path. These functions can use either the short or verbose API. The available transforms are:
+
+* `translate(dx, dy)`  
+  Translates the `Path()` by x-dimension `dx` and y-dimension `dy`. Both dimensions default to zero.
+* `rotate(angle, rx, ry)`  
+  Rotates the `Path()` about the point `[rx, ry]` by `angle`. If `rx` and `ry` are not supplied, it will rotate the path about `[0, 0]`. Angle dimensions are expected in degrees.
+* `scale(sx, sy)`  
+  Scales the `Path()` in x- and y- dimension by `sx` and `sy`. If only `sx` is supplied, the `Path()` will scale uniformly in the x- and y- dimensions.
+* `shearX(angle)`  
+  Performs a shear transformation in the x-dimension by `angle`. Angle dimensions are expected in degrees.
+* `shearY(angle)`   
+  Performs a shear transformation in the y-dimension by `angle`. Angle dimensions are expected in degrees.
+
+All transform functions can be chained in the same way as the previous functions, so if we have a `Path()`...
+
+```js
+var path = Path()
+  .moveto(0, 0)
+  .lineto(0, 1)
+  .curveto(1, 1, 2, 5, 3, 1)
+  .arc(1, 1, 0, 0, 1, 1, 0)
+  .closepath()
+```
+
+...the path could be transformed by any of these functions in order:
+
+```js
+var transformedPath = path
+  .translate(0, 2)
+  .rotate(30, 4, 2)
+  .scale(2, 3)
+  .shearX(15)
+  .shearY(-30)
+```
